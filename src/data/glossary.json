@@ -1,0 +1,3166 @@
+{
+  "nodes": [
+    {
+      "id": "ai",
+      "term": "AI",
+      "fullName": "Artificial Intelligence",
+      "category": "핵심 개념",
+      "description": "인공지능(AI)은 인간의 학습, 추론, 자기 수정 등의 지적 능력을 컴퓨터 시스템으로 구현한 기술입니다. 머신러닝, 딥러닝, 자연어 처리 등 다양한 하위 분야를 포함합니다.",
+      "connections": [
+        "ml",
+        "llm",
+        "nlp",
+        "agi",
+        "narrow-ai"
+      ],
+      "color": "#00d4ff",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "핵심"
+      ]
+    },
+    {
+      "id": "ml",
+      "term": "ML",
+      "fullName": "Machine Learning",
+      "category": "핵심 개념",
+      "description": "머신러닝은 명시적 프로그래밍 없이 데이터로부터 학습하여 패턴을 인식하고 예측을 수행하는 AI의 하위 분야입니다. 지도학습, 비지도학습, 강화학습 등의 방법론이 있습니다.",
+      "connections": [
+        "ai",
+        "dl",
+        "supervised",
+        "unsupervised",
+        "reinforcement"
+      ],
+      "color": "#7c3aed",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "핵심"
+      ]
+    },
+    {
+      "id": "dl",
+      "term": "Deep Learning",
+      "fullName": "Deep Learning",
+      "category": "핵심 개념",
+      "description": "딥러닝은 여러 층의 신경망을 사용하여 복잡한 패턴을 학습하는 머신러닝의 하위 분야입니다. 이미지 인식, 음성 인식, 자연어 처리 등에서 혁신적인 성과를 이루었습니다.",
+      "connections": [
+        "ml",
+        "transformer",
+        "neural-network",
+        "cnn",
+        "rnn"
+      ],
+      "color": "#f472b6",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "핵심"
+      ]
+    },
+    {
+      "id": "llm",
+      "term": "LLM",
+      "fullName": "Large Language Model",
+      "category": "모델",
+      "description": "대규모 언어 모델은 방대한 텍스트 데이터로 학습된 딥러닝 모델로, 자연어 이해와 생성이 가능합니다. GPT, Claude, LLaMA 등이 대표적인 예시입니다.",
+      "connections": [
+        "ai",
+        "transformer",
+        "token",
+        "prompt",
+        "rag",
+        "fine-tuning",
+        "gpt",
+        "claude"
+      ],
+      "color": "#00ffcc",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "transformer",
+      "term": "Transformer",
+      "fullName": "Transformer Architecture",
+      "category": "아키텍처",
+      "description": "트랜스포머는 Self-Attention 메커니즘을 기반으로 한 신경망 아키텍처입니다. 2017년 'Attention is All You Need' 논문에서 소개되어 현대 LLM의 기반이 되었습니다.",
+      "connections": [
+        "ml",
+        "dl",
+        "llm",
+        "attention",
+        "encoder",
+        "decoder"
+      ],
+      "color": "#fbbf24",
+      "level": "중급",
+      "tags": [
+        "핵심",
+        "최신",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "attention",
+      "term": "Attention",
+      "fullName": "Attention Mechanism",
+      "category": "아키텍처",
+      "description": "어텐션 메커니즘은 입력 시퀀스의 각 부분에 다른 가중치를 부여하여 중요한 정보에 집중하는 기법입니다. Self-Attention, Cross-Attention, Multi-Head Attention 등이 있습니다.",
+      "connections": [
+        "transformer",
+        "context-window",
+        "mha"
+      ],
+      "color": "#fb923c",
+      "level": "중급",
+      "tags": [
+        "핵심",
+        "이론",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "token",
+      "term": "Token",
+      "fullName": "Token",
+      "category": "데이터",
+      "description": "토큰은 텍스트를 LLM이 처리할 수 있는 최소 단위로 분할한 것입니다. 단어, 서브워드, 문자 등이 될 수 있으며, 토크나이저가 이 변환을 수행합니다.",
+      "connections": [
+        "llm",
+        "embedding",
+        "context-window",
+        "tokenizer"
+      ],
+      "color": "#a3e635",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "데이터"
+      ]
+    },
+    {
+      "id": "tokenizer",
+      "term": "Tokenizer",
+      "fullName": "Tokenizer",
+      "category": "데이터",
+      "description": "토크나이저는 텍스트를 토큰으로 변환하는 도구입니다. BPE(Byte Pair Encoding), WordPiece, SentencePiece 등의 알고리즘이 사용됩니다.",
+      "connections": [
+        "token",
+        "embedding",
+        "bpe"
+      ],
+      "color": "#84cc16",
+      "level": "중급",
+      "tags": [
+        "데이터"
+      ]
+    },
+    {
+      "id": "embedding",
+      "term": "Embedding",
+      "fullName": "Vector Embedding",
+      "category": "데이터",
+      "description": "임베딩은 텍스트, 이미지 등의 데이터를 고차원 벡터 공간의 숫자 배열로 변환한 것입니다. 의미적으로 유사한 항목은 벡터 공간에서 가까이 위치합니다.",
+      "connections": [
+        "token",
+        "vector-db",
+        "semantic-search",
+        "word2vec"
+      ],
+      "color": "#22d3ee",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "데이터"
+      ]
+    },
+    {
+      "id": "vector-db",
+      "term": "Vector DB",
+      "fullName": "Vector Database",
+      "category": "인프라",
+      "description": "벡터 데이터베이스는 임베딩 벡터를 저장하고 유사도 검색을 수행하는 특수 데이터베이스입니다. Pinecone, Weaviate, Chroma, Milvus 등이 있습니다.",
+      "connections": [
+        "embedding",
+        "rag",
+        "semantic-search",
+        "faiss"
+      ],
+      "color": "#818cf8",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "최신",
+        "인프라"
+      ]
+    },
+    {
+      "id": "rag",
+      "term": "RAG",
+      "fullName": "Retrieval-Augmented Generation",
+      "category": "기법",
+      "description": "RAG는 외부 지식 베이스에서 관련 정보를 검색하여 LLM의 응답 생성을 보강하는 기법입니다. 환각을 줄이고 최신 정보를 제공할 수 있습니다.",
+      "connections": [
+        "llm",
+        "vector-db",
+        "chunk",
+        "semantic-search"
+      ],
+      "color": "#e879f9",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "최신",
+        "기법"
+      ]
+    },
+    {
+      "id": "chunk",
+      "term": "Chunk",
+      "fullName": "Text Chunking",
+      "category": "데이터",
+      "description": "청킹은 대용량 문서를 LLM이 처리할 수 있는 작은 조각으로 분할하는 과정입니다. 적절한 청크 크기와 오버랩 설정이 RAG 성능에 중요합니다.",
+      "connections": [
+        "rag",
+        "embedding",
+        "context-window"
+      ],
+      "color": "#4ade80",
+      "level": "중급",
+      "tags": [
+        "데이터"
+      ]
+    },
+    {
+      "id": "prompt",
+      "term": "Prompt",
+      "fullName": "Prompt Engineering",
+      "category": "기법",
+      "description": "프롬프트는 LLM에 주어지는 입력 텍스트이며, 프롬프트 엔지니어링은 원하는 출력을 얻기 위해 프롬프트를 설계하는 기법입니다. Zero-shot, Few-shot, CoT 등이 있습니다.",
+      "connections": [
+        "llm",
+        "context-window",
+        "cot",
+        "few-shot",
+        "zero-shot",
+        "system-prompt"
+      ],
+      "color": "#f43f5e",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "cot",
+      "term": "CoT",
+      "fullName": "Chain of Thought",
+      "category": "기법",
+      "description": "Chain of Thought는 LLM이 단계별로 추론 과정을 명시적으로 생성하도록 유도하는 프롬프팅 기법입니다. 복잡한 추론 작업의 정확도를 향상시킵니다.",
+      "connections": [
+        "prompt",
+        "reasoning",
+        "tot"
+      ],
+      "color": "#ef4444",
+      "level": "중급",
+      "tags": [
+        "최신",
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "context-window",
+      "term": "Context Window",
+      "fullName": "Context Window",
+      "category": "아키텍처",
+      "description": "컨텍스트 윈도우는 LLM이 한 번에 처리할 수 있는 최대 토큰 수입니다. GPT-4는 128K, Claude는 200K 토큰까지 지원합니다.",
+      "connections": [
+        "token",
+        "attention",
+        "prompt",
+        "chunk"
+      ],
+      "color": "#f97316",
+      "level": "기초",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "fine-tuning",
+      "term": "Fine-tuning",
+      "fullName": "Fine-tuning",
+      "category": "기법",
+      "description": "파인튜닝은 사전 학습된 모델을 특정 작업이나 도메인에 맞게 추가 학습시키는 과정입니다. LoRA, QLoRA 등의 효율적인 파인튜닝 기법이 있습니다.",
+      "connections": [
+        "llm",
+        "lora",
+        "rlhf",
+        "sft"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "lora",
+      "term": "LoRA",
+      "fullName": "Low-Rank Adaptation",
+      "category": "기법",
+      "description": "LoRA는 모델의 가중치 행렬에 저랭크 분해를 적용하여 적은 파라미터만 학습하는 효율적인 파인튜닝 기법입니다. 메모리와 연산 비용을 크게 절감합니다.",
+      "connections": [
+        "fine-tuning",
+        "peft",
+        "qlora"
+      ],
+      "color": "#06b6d4",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "rlhf",
+      "term": "RLHF",
+      "fullName": "Reinforcement Learning from Human Feedback",
+      "category": "기법",
+      "description": "RLHF는 인간의 피드백을 보상 신호로 사용하여 모델을 학습시키는 기법입니다. LLM을 인간의 선호도에 맞게 정렬하는 데 핵심적인 역할을 합니다.",
+      "connections": [
+        "fine-tuning",
+        "alignment",
+        "dpo",
+        "ppo"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "mcp",
+      "term": "MCP",
+      "fullName": "Model Context Protocol",
+      "category": "인프라",
+      "description": "MCP는 AI 모델이 외부 도구, 데이터 소스와 표준화된 방식으로 상호작용할 수 있게 하는 프로토콜입니다. Anthropic이 개발하여 오픈소스로 공개했습니다.",
+      "connections": [
+        "agent",
+        "tool-use",
+        "llm"
+      ],
+      "color": "#ec4899",
+      "level": "중급",
+      "tags": [
+        "최신",
+        "인프라"
+      ]
+    },
+    {
+      "id": "agent",
+      "term": "Agent",
+      "fullName": "AI Agent",
+      "category": "응용",
+      "description": "AI 에이전트는 환경을 인식하고 자율적으로 행동을 결정하여 목표를 달성하는 시스템입니다. LLM 기반 에이전트는 추론, 계획, 도구 사용이 가능합니다.",
+      "connections": [
+        "mcp",
+        "tool-use",
+        "reasoning",
+        "llm",
+        "multi-agent"
+      ],
+      "color": "#f59e0b",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "최신",
+        "응용"
+      ]
+    },
+    {
+      "id": "tool-use",
+      "term": "Tool Use",
+      "fullName": "Function Calling / Tool Use",
+      "category": "기법",
+      "description": "Tool Use는 LLM이 외부 API, 함수, 도구를 호출하여 실제 작업을 수행할 수 있게 하는 기능입니다. 검색, 코드 실행, 데이터 조작 등이 가능합니다.",
+      "connections": [
+        "agent",
+        "mcp",
+        "llm"
+      ],
+      "color": "#10b981",
+      "level": "중급",
+      "tags": [
+        "최신",
+        "기법"
+      ]
+    },
+    {
+      "id": "nlp",
+      "term": "NLP",
+      "fullName": "Natural Language Processing",
+      "category": "핵심 개념",
+      "description": "자연어 처리는 컴퓨터가 인간의 언어를 이해하고 생성할 수 있게 하는 AI 분야입니다. 텍스트 분류, 번역, 요약, 질의응답 등의 작업을 포함합니다.",
+      "connections": [
+        "ai",
+        "llm",
+        "transformer",
+        "ner",
+        "sentiment"
+      ],
+      "color": "#6366f1",
+      "level": "기초",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "semantic-search",
+      "term": "Semantic Search",
+      "fullName": "Semantic Search",
+      "category": "기법",
+      "description": "시맨틱 검색은 키워드 매칭이 아닌 의미적 유사성을 기반으로 검색하는 기법입니다. 임베딩과 벡터 유사도를 활용하여 더 정확한 검색 결과를 제공합니다.",
+      "connections": [
+        "embedding",
+        "vector-db",
+        "rag"
+      ],
+      "color": "#0ea5e9",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "neural-network",
+      "term": "Neural Network",
+      "fullName": "Artificial Neural Network",
+      "category": "아키텍처",
+      "description": "인공 신경망은 생물학적 뉴런의 구조를 모방한 컴퓨팅 시스템입니다. 입력층, 은닉층, 출력층으로 구성되며 딥러닝의 기반이 됩니다.",
+      "connections": [
+        "dl",
+        "ml",
+        "transformer",
+        "perceptron",
+        "activation"
+      ],
+      "color": "#d946ef",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "reasoning",
+      "term": "Reasoning",
+      "fullName": "AI Reasoning",
+      "category": "핵심 개념",
+      "description": "AI 추론은 주어진 정보로부터 논리적 결론을 도출하는 능력입니다. 수학 문제 해결, 코드 디버깅, 복잡한 의사결정 등에 필요합니다.",
+      "connections": [
+        "agent",
+        "cot",
+        "llm",
+        "tot"
+      ],
+      "color": "#facc15",
+      "level": "중급",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "alignment",
+      "term": "Alignment",
+      "fullName": "AI Alignment",
+      "category": "안전",
+      "description": "AI 정렬은 AI 시스템의 목표와 행동을 인간의 가치와 의도에 맞추는 연구 분야입니다. 안전하고 유익한 AI 개발에 핵심적입니다.",
+      "connections": [
+        "rlhf",
+        "safety",
+        "constitutional-ai"
+      ],
+      "color": "#a855f7",
+      "level": "중급",
+      "tags": [
+        "안전"
+      ]
+    },
+    {
+      "id": "safety",
+      "term": "AI Safety",
+      "fullName": "AI Safety",
+      "category": "안전",
+      "description": "AI 안전은 AI 시스템이 의도한 대로 안전하게 작동하도록 보장하는 연구 분야입니다. 견고성, 해석 가능성, 제어 가능성 등을 포함합니다.",
+      "connections": [
+        "alignment",
+        "hallucination",
+        "red-teaming",
+        "interpretability"
+      ],
+      "color": "#dc2626",
+      "level": "중급",
+      "tags": [
+        "안전"
+      ]
+    },
+    {
+      "id": "hallucination",
+      "term": "Hallucination",
+      "fullName": "AI Hallucination",
+      "category": "안전",
+      "description": "환각은 LLM이 사실이 아닌 정보를 자신있게 생성하는 현상입니다. RAG, 사실 확인, 불확실성 표현 등으로 완화할 수 있습니다.",
+      "connections": [
+        "safety",
+        "rag",
+        "llm",
+        "grounding"
+      ],
+      "color": "#be123c",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "실무",
+        "안전"
+      ]
+    },
+    {
+      "id": "peft",
+      "term": "PEFT",
+      "fullName": "Parameter-Efficient Fine-Tuning",
+      "category": "기법",
+      "description": "PEFT는 전체 모델 파라미터 대신 소수의 파라미터만 학습하는 파인튜닝 기법들의 총칭입니다. LoRA, Prefix Tuning, Adapter 등이 포함됩니다.",
+      "connections": [
+        "lora",
+        "fine-tuning",
+        "adapter"
+      ],
+      "color": "#0891b2",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "gpt",
+      "term": "GPT",
+      "fullName": "Generative Pre-trained Transformer",
+      "category": "모델",
+      "description": "GPT는 OpenAI가 개발한 대규모 언어 모델 시리즈입니다. GPT-3, GPT-4, GPT-4o 등이 있으며, ChatGPT의 기반 모델입니다.",
+      "connections": [
+        "llm",
+        "transformer",
+        "openai",
+        "chatgpt"
+      ],
+      "color": "#10b981",
+      "level": "기초",
+      "tags": [
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "claude",
+      "term": "Claude",
+      "fullName": "Claude AI",
+      "category": "모델",
+      "description": "Claude는 Anthropic이 개발한 대규모 언어 모델입니다. Constitutional AI 기법을 사용하여 안전하고 유용하게 설계되었습니다.",
+      "connections": [
+        "llm",
+        "anthropic",
+        "constitutional-ai"
+      ],
+      "color": "#d97706",
+      "level": "기초",
+      "tags": [
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "cnn",
+      "term": "CNN",
+      "fullName": "Convolutional Neural Network",
+      "category": "아키텍처",
+      "description": "합성곱 신경망은 이미지 처리에 특화된 신경망 구조입니다. 합성곱 층을 통해 공간적 특징을 효과적으로 추출합니다.",
+      "connections": [
+        "dl",
+        "computer-vision",
+        "neural-network"
+      ],
+      "color": "#0d9488",
+      "level": "중급",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "rnn",
+      "term": "RNN",
+      "fullName": "Recurrent Neural Network",
+      "category": "아키텍처",
+      "description": "순환 신경망은 시퀀스 데이터 처리에 적합한 신경망입니다. LSTM, GRU 등의 변형이 있으며, 트랜스포머 이전에 NLP에서 주로 사용되었습니다.",
+      "connections": [
+        "dl",
+        "lstm",
+        "neural-network"
+      ],
+      "color": "#7c3aed",
+      "level": "중급",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "lstm",
+      "term": "LSTM",
+      "fullName": "Long Short-Term Memory",
+      "category": "아키텍처",
+      "description": "LSTM은 장기 의존성 문제를 해결하기 위해 설계된 RNN의 변형입니다. 게이트 메커니즘을 통해 정보의 흐름을 제어합니다.",
+      "connections": [
+        "rnn",
+        "gru"
+      ],
+      "color": "#4f46e5",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "gru",
+      "term": "GRU",
+      "fullName": "Gated Recurrent Unit",
+      "category": "아키텍처",
+      "description": "GRU는 LSTM의 간소화 버전으로, 더 적은 파라미터로 유사한 성능을 제공합니다. 리셋 게이트와 업데이트 게이트를 사용합니다.",
+      "connections": [
+        "rnn",
+        "lstm"
+      ],
+      "color": "#6366f1",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "gan",
+      "term": "GAN",
+      "fullName": "Generative Adversarial Network",
+      "category": "아키텍처",
+      "description": "생성적 적대 신경망은 생성자와 판별자가 경쟁하며 학습하는 구조입니다. 이미지 생성, 스타일 변환 등에 활용됩니다.",
+      "connections": [
+        "dl",
+        "generative-ai",
+        "diffusion"
+      ],
+      "color": "#ec4899",
+      "level": "심화",
+      "tags": [
+        "생성",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "diffusion",
+      "term": "Diffusion",
+      "fullName": "Diffusion Models",
+      "category": "아키텍처",
+      "description": "확산 모델은 노이즈를 점진적으로 제거하여 이미지를 생성하는 기법입니다. DALL-E, Stable Diffusion, Midjourney의 기반 기술입니다.",
+      "connections": [
+        "generative-ai",
+        "gan",
+        "stable-diffusion",
+        "dall-e"
+      ],
+      "color": "#f472b6",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "생성",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "vae",
+      "term": "VAE",
+      "fullName": "Variational Autoencoder",
+      "category": "아키텍처",
+      "description": "변분 오토인코더는 데이터의 잠재 표현을 학습하는 생성 모델입니다. 이미지 생성, 데이터 압축 등에 활용됩니다.",
+      "connections": [
+        "autoencoder",
+        "generative-ai",
+        "latent-space"
+      ],
+      "color": "#f59e0b",
+      "level": "심화",
+      "tags": [
+        "생성",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "autoencoder",
+      "term": "Autoencoder",
+      "fullName": "Autoencoder",
+      "category": "아키텍처",
+      "description": "오토인코더는 입력을 압축했다가 복원하는 신경망입니다. 차원 축소, 노이즈 제거, 이상 탐지 등에 활용됩니다.",
+      "connections": [
+        "vae",
+        "neural-network",
+        "encoder"
+      ],
+      "color": "#84cc16",
+      "level": "심화",
+      "tags": [
+        "생성",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "encoder",
+      "term": "Encoder",
+      "fullName": "Encoder",
+      "category": "아키텍처",
+      "description": "인코더는 입력 데이터를 잠재 표현으로 변환하는 신경망 구성요소입니다. 트랜스포머의 인코더는 입력 시퀀스를 처리합니다.",
+      "connections": [
+        "transformer",
+        "decoder",
+        "autoencoder",
+        "bert"
+      ],
+      "color": "#22d3ee",
+      "level": "중급",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "decoder",
+      "term": "Decoder",
+      "fullName": "Decoder",
+      "category": "아키텍처",
+      "description": "디코더는 잠재 표현을 출력 데이터로 변환하는 신경망 구성요소입니다. GPT와 같은 언어 모델은 디코더 전용 구조입니다.",
+      "connections": [
+        "transformer",
+        "encoder",
+        "gpt"
+      ],
+      "color": "#a78bfa",
+      "level": "중급",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "bert",
+      "term": "BERT",
+      "fullName": "Bidirectional Encoder Representations from Transformers",
+      "category": "모델",
+      "description": "BERT는 Google이 개발한 양방향 트랜스포머 인코더 모델입니다. 사전 학습 후 다양한 NLP 작업에 파인튜닝하여 사용합니다.",
+      "connections": [
+        "transformer",
+        "encoder",
+        "nlp",
+        "mlm"
+      ],
+      "color": "#fbbf24",
+      "level": "중급",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "supervised",
+      "term": "Supervised Learning",
+      "fullName": "Supervised Learning",
+      "category": "핵심 개념",
+      "description": "지도학습은 레이블이 있는 데이터로 모델을 학습시키는 방법입니다. 분류, 회귀 등의 작업에 사용됩니다.",
+      "connections": [
+        "ml",
+        "classification",
+        "regression"
+      ],
+      "color": "#4ade80",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "핵심"
+      ]
+    },
+    {
+      "id": "unsupervised",
+      "term": "Unsupervised Learning",
+      "fullName": "Unsupervised Learning",
+      "category": "핵심 개념",
+      "description": "비지도학습은 레이블 없이 데이터의 패턴을 찾는 학습 방법입니다. 클러스터링, 차원 축소 등에 사용됩니다.",
+      "connections": [
+        "ml",
+        "clustering",
+        "dimensionality-reduction"
+      ],
+      "color": "#2dd4bf",
+      "level": "기초",
+      "tags": [
+        "필수",
+        "핵심"
+      ]
+    },
+    {
+      "id": "reinforcement",
+      "term": "Reinforcement Learning",
+      "fullName": "Reinforcement Learning",
+      "category": "핵심 개념",
+      "description": "강화학습은 에이전트가 환경과 상호작용하며 보상을 최대화하는 행동을 학습하는 방법입니다. 게임, 로보틱스 등에 활용됩니다.",
+      "connections": [
+        "ml",
+        "rlhf",
+        "ppo",
+        "reward-model"
+      ],
+      "color": "#f472b6",
+      "level": "중급",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "classification",
+      "term": "Classification",
+      "fullName": "Classification",
+      "category": "응용",
+      "description": "분류는 입력 데이터를 미리 정의된 카테고리 중 하나로 할당하는 작업입니다. 스팸 감지, 이미지 분류 등이 예시입니다.",
+      "connections": [
+        "supervised",
+        "sentiment",
+        "logistic-regression"
+      ],
+      "color": "#60a5fa",
+      "level": "기초",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "regression",
+      "term": "Regression",
+      "fullName": "Regression",
+      "category": "응용",
+      "description": "회귀는 연속적인 수치를 예측하는 작업입니다. 주가 예측, 부동산 가격 예측 등에 사용됩니다.",
+      "connections": [
+        "supervised",
+        "linear-regression"
+      ],
+      "color": "#34d399",
+      "level": "기초",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "clustering",
+      "term": "Clustering",
+      "fullName": "Clustering",
+      "category": "응용",
+      "description": "클러스터링은 유사한 데이터 포인트를 그룹으로 묶는 비지도학습 기법입니다. K-means, DBSCAN 등의 알고리즘이 있습니다.",
+      "connections": [
+        "unsupervised",
+        "k-means"
+      ],
+      "color": "#a78bfa",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "term": "Computer Vision",
+      "fullName": "Computer Vision",
+      "category": "응용",
+      "description": "컴퓨터 비전은 컴퓨터가 이미지와 비디오를 이해하고 처리하는 AI 분야입니다. 객체 인식, 이미지 분할, 얼굴 인식 등을 포함합니다.",
+      "connections": [
+        "cnn",
+        "object-detection",
+        "image-segmentation",
+        "multimodal"
+      ],
+      "color": "#f97316",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "object-detection",
+      "term": "Object Detection",
+      "fullName": "Object Detection",
+      "category": "응용",
+      "description": "객체 탐지는 이미지에서 객체의 위치를 찾고 분류하는 작업입니다. YOLO, Faster R-CNN 등의 모델이 사용됩니다.",
+      "connections": [
+        "computer-vision",
+        "yolo"
+      ],
+      "color": "#fb923c",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "image-segmentation",
+      "term": "Image Segmentation",
+      "fullName": "Image Segmentation",
+      "category": "응용",
+      "description": "이미지 분할은 이미지의 각 픽셀을 카테고리로 분류하는 작업입니다. 자율주행, 의료 영상 분석 등에 활용됩니다.",
+      "connections": [
+        "computer-vision",
+        "sam"
+      ],
+      "color": "#e879f9",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "multimodal",
+      "term": "Multimodal AI",
+      "fullName": "Multimodal AI",
+      "category": "핵심 개념",
+      "description": "멀티모달 AI는 텍스트, 이미지, 오디오 등 여러 형태의 데이터를 함께 처리하는 시스템입니다. GPT-4V, Gemini 등이 예시입니다.",
+      "connections": [
+        "llm",
+        "computer-vision",
+        "clip",
+        "gpt-4v"
+      ],
+      "color": "#06b6d4",
+      "level": "중급",
+      "tags": [
+        "최신",
+        "핵심"
+      ]
+    },
+    {
+      "id": "generative-ai",
+      "term": "Generative AI",
+      "fullName": "Generative AI",
+      "category": "핵심 개념",
+      "description": "생성형 AI는 새로운 콘텐츠(텍스트, 이미지, 코드 등)를 생성할 수 있는 AI 시스템입니다. LLM, 이미지 생성 모델 등이 포함됩니다.",
+      "connections": [
+        "llm",
+        "diffusion",
+        "gan",
+        "stable-diffusion"
+      ],
+      "color": "#8b5cf6",
+      "level": "기초",
+      "tags": [
+        "최신",
+        "생성",
+        "핵심"
+      ]
+    },
+    {
+      "id": "few-shot",
+      "term": "Few-shot Learning",
+      "fullName": "Few-shot Learning",
+      "category": "기법",
+      "description": "Few-shot 학습은 프롬프트에 소수의 예시를 제공하여 모델이 새로운 작업을 수행하도록 하는 기법입니다. 별도 학습 없이 적용 가능합니다.",
+      "connections": [
+        "prompt",
+        "zero-shot",
+        "in-context-learning"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "zero-shot",
+      "term": "Zero-shot Learning",
+      "fullName": "Zero-shot Learning",
+      "category": "기법",
+      "description": "Zero-shot 학습은 예시 없이 자연어 지시만으로 모델이 새로운 작업을 수행하도록 하는 기법입니다.",
+      "connections": [
+        "prompt",
+        "few-shot",
+        "in-context-learning"
+      ],
+      "color": "#0d9488",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "in-context-learning",
+      "term": "In-Context Learning",
+      "fullName": "In-Context Learning",
+      "category": "기법",
+      "description": "컨텍스트 내 학습은 프롬프트에 제공된 예시나 지시를 통해 모델이 새로운 작업을 학습하는 LLM의 능력입니다.",
+      "connections": [
+        "few-shot",
+        "zero-shot",
+        "prompt"
+      ],
+      "color": "#0891b2",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "transfer-learning",
+      "term": "Transfer Learning",
+      "fullName": "Transfer Learning",
+      "category": "기법",
+      "description": "전이 학습은 한 작업에서 학습한 지식을 다른 관련 작업에 적용하는 기법입니다. 사전 학습 모델을 활용하여 학습 효율을 높입니다.",
+      "connections": [
+        "fine-tuning",
+        "pretrain"
+      ],
+      "color": "#7c3aed",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "pretrain",
+      "term": "Pre-training",
+      "fullName": "Pre-training",
+      "category": "기법",
+      "description": "사전 학습은 대규모 데이터로 일반적인 표현을 먼저 학습하는 과정입니다. 이후 특정 작업에 파인튜닝하여 사용합니다.",
+      "connections": [
+        "transfer-learning",
+        "fine-tuning",
+        "ssl"
+      ],
+      "color": "#6366f1",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "ssl",
+      "term": "Self-Supervised Learning",
+      "fullName": "Self-Supervised Learning",
+      "category": "기법",
+      "description": "자기 지도 학습은 레이블 없이 데이터 자체에서 학습 신호를 생성하는 방법입니다. MLM, NSP 등의 사전 학습 목표가 포함됩니다.",
+      "connections": [
+        "pretrain",
+        "mlm",
+        "contrastive-learning"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "mlm",
+      "term": "MLM",
+      "fullName": "Masked Language Modeling",
+      "category": "기법",
+      "description": "마스크 언어 모델링은 입력의 일부를 마스킹하고 예측하도록 학습하는 방법입니다. BERT의 주요 사전 학습 목표입니다.",
+      "connections": [
+        "bert",
+        "ssl",
+        "pretrain"
+      ],
+      "color": "#a855f7",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "contrastive-learning",
+      "term": "Contrastive Learning",
+      "fullName": "Contrastive Learning",
+      "category": "기법",
+      "description": "대조 학습은 유사한 샘플은 가깝게, 다른 샘플은 멀게 표현을 학습하는 방법입니다. CLIP, SimCLR 등에 사용됩니다.",
+      "connections": [
+        "ssl",
+        "clip",
+        "embedding"
+      ],
+      "color": "#ec4899",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "clip",
+      "term": "CLIP",
+      "fullName": "Contrastive Language-Image Pre-training",
+      "category": "모델",
+      "description": "CLIP은 텍스트와 이미지를 동일한 공간에 임베딩하도록 학습된 OpenAI 모델입니다. 제로샷 이미지 분류가 가능합니다.",
+      "connections": [
+        "contrastive-learning",
+        "multimodal",
+        "openai"
+      ],
+      "color": "#f472b6",
+      "level": "심화",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "stable-diffusion",
+      "term": "Stable Diffusion",
+      "fullName": "Stable Diffusion",
+      "category": "모델",
+      "description": "Stable Diffusion은 Stability AI가 개발한 오픈소스 이미지 생성 모델입니다. 텍스트 프롬프트로 고품질 이미지를 생성합니다.",
+      "connections": [
+        "diffusion",
+        "generative-ai",
+        "latent-space"
+      ],
+      "color": "#a855f7",
+      "level": "중급",
+      "tags": [
+        "최신",
+        "생성",
+        "모델"
+      ]
+    },
+    {
+      "id": "dall-e",
+      "term": "DALL-E",
+      "fullName": "DALL-E",
+      "category": "모델",
+      "description": "DALL-E는 OpenAI가 개발한 텍스트-이미지 생성 모델입니다. 자연어 설명으로 창의적인 이미지를 생성합니다.",
+      "connections": [
+        "diffusion",
+        "generative-ai",
+        "openai"
+      ],
+      "color": "#10b981",
+      "level": "중급",
+      "tags": [
+        "생성",
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "midjourney",
+      "term": "Midjourney",
+      "fullName": "Midjourney",
+      "category": "모델",
+      "description": "Midjourney는 예술적 스타일의 이미지 생성에 특화된 AI 모델입니다. Discord를 통해 서비스됩니다.",
+      "connections": [
+        "diffusion",
+        "generative-ai"
+      ],
+      "color": "#f59e0b",
+      "level": "기초",
+      "tags": [
+        "생성",
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "term": "ChatGPT",
+      "fullName": "ChatGPT",
+      "category": "응용",
+      "description": "ChatGPT는 OpenAI의 대화형 AI 서비스입니다. GPT 모델을 기반으로 자연스러운 대화와 다양한 작업을 수행합니다.",
+      "connections": [
+        "gpt",
+        "openai",
+        "llm"
+      ],
+      "color": "#10b981",
+      "level": "기초",
+      "tags": [
+        "실무",
+        "최신",
+        "응용"
+      ]
+    },
+    {
+      "id": "openai",
+      "term": "OpenAI",
+      "fullName": "OpenAI",
+      "category": "기업/조직",
+      "description": "OpenAI는 GPT, DALL-E, Whisper 등을 개발한 AI 연구 기업입니다. ChatGPT와 API 서비스를 제공합니다.",
+      "connections": [
+        "gpt",
+        "chatgpt",
+        "dall-e",
+        "clip"
+      ],
+      "color": "#10a37f",
+      "level": "기초",
+      "tags": [
+        "기업"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "term": "Anthropic",
+      "fullName": "Anthropic",
+      "category": "기업/조직",
+      "description": "Anthropic은 Claude AI를 개발한 AI 안전 연구 기업입니다. Constitutional AI 등 안전한 AI 개발 방법론을 연구합니다.",
+      "connections": [
+        "claude",
+        "constitutional-ai",
+        "alignment"
+      ],
+      "color": "#d97706",
+      "level": "기초",
+      "tags": [
+        "기업"
+      ]
+    },
+    {
+      "id": "google-ai",
+      "term": "Google AI",
+      "fullName": "Google AI / DeepMind",
+      "category": "기업/조직",
+      "description": "Google AI와 DeepMind는 Gemini, AlphaFold, BERT 등을 개발한 AI 연구 조직입니다.",
+      "connections": [
+        "gemini",
+        "bert",
+        "alphafold"
+      ],
+      "color": "#4285f4",
+      "level": "기초",
+      "tags": [
+        "기업"
+      ]
+    },
+    {
+      "id": "gemini",
+      "term": "Gemini",
+      "fullName": "Google Gemini",
+      "category": "모델",
+      "description": "Gemini는 Google이 개발한 멀티모달 AI 모델 시리즈입니다. 텍스트, 이미지, 코드, 오디오 등을 처리합니다.",
+      "connections": [
+        "google-ai",
+        "multimodal",
+        "llm"
+      ],
+      "color": "#4285f4",
+      "level": "기초",
+      "tags": [
+        "최신",
+        "모델"
+      ]
+    },
+    {
+      "id": "llama",
+      "term": "LLaMA",
+      "fullName": "Large Language Model Meta AI",
+      "category": "모델",
+      "description": "LLaMA는 Meta가 개발한 오픈 소스 대규모 언어 모델 시리즈입니다. 연구 및 상업적 용도로 널리 사용됩니다.",
+      "connections": [
+        "llm",
+        "meta-ai",
+        "open-source"
+      ],
+      "color": "#0668e1",
+      "level": "중급",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "meta-ai",
+      "term": "Meta AI",
+      "fullName": "Meta AI",
+      "category": "기업/조직",
+      "description": "Meta AI는 LLaMA, Segment Anything 등을 개발한 Meta의 AI 연구 조직입니다.",
+      "connections": [
+        "llama",
+        "sam"
+      ],
+      "color": "#0668e1",
+      "level": "기초",
+      "tags": [
+        "기업"
+      ]
+    },
+    {
+      "id": "mistral",
+      "term": "Mistral",
+      "fullName": "Mistral AI",
+      "category": "모델",
+      "description": "Mistral은 프랑스 스타트업이 개발한 효율적인 오픈소스 LLM입니다. 작은 크기에도 뛰어난 성능을 보입니다.",
+      "connections": [
+        "llm",
+        "open-source"
+      ],
+      "color": "#ff7000",
+      "level": "중급",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "open-source",
+      "term": "Open Source AI",
+      "fullName": "Open Source AI",
+      "category": "인프라",
+      "description": "오픈소스 AI는 모델 가중치와 코드가 공개된 AI 시스템입니다. LLaMA, Mistral, Stable Diffusion 등이 있습니다.",
+      "connections": [
+        "llama",
+        "mistral",
+        "huggingface"
+      ],
+      "color": "#f97316",
+      "level": "기초",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "term": "Hugging Face",
+      "fullName": "Hugging Face",
+      "category": "인프라",
+      "description": "Hugging Face는 AI 모델, 데이터셋, 라이브러리를 공유하는 플랫폼입니다. Transformers 라이브러리로 유명합니다.",
+      "connections": [
+        "open-source",
+        "transformers-lib"
+      ],
+      "color": "#ffcd00",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "인프라"
+      ]
+    },
+    {
+      "id": "transformers-lib",
+      "term": "Transformers",
+      "fullName": "Transformers Library",
+      "category": "인프라",
+      "description": "Transformers는 Hugging Face가 개발한 NLP/AI 라이브러리입니다. 수천 개의 사전 학습 모델을 쉽게 사용할 수 있습니다.",
+      "connections": [
+        "huggingface",
+        "pytorch",
+        "tensorflow"
+      ],
+      "color": "#ff6f00",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "pytorch",
+      "term": "PyTorch",
+      "fullName": "PyTorch",
+      "category": "인프라",
+      "description": "PyTorch는 Meta가 개발한 딥러닝 프레임워크입니다. 동적 계산 그래프와 Python 친화적 API로 인기가 높습니다.",
+      "connections": [
+        "tensorflow",
+        "transformers-lib",
+        "dl"
+      ],
+      "color": "#ee4c2c",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "tensorflow",
+      "term": "TensorFlow",
+      "fullName": "TensorFlow",
+      "category": "인프라",
+      "description": "TensorFlow는 Google이 개발한 딥러닝 프레임워크입니다. 프로덕션 배포와 모바일/웹 지원이 강점입니다.",
+      "connections": [
+        "pytorch",
+        "keras",
+        "dl"
+      ],
+      "color": "#ff6f00",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "keras",
+      "term": "Keras",
+      "fullName": "Keras",
+      "category": "인프라",
+      "description": "Keras는 사용하기 쉬운 딥러닝 API입니다. TensorFlow의 고수준 인터페이스로 통합되었습니다.",
+      "connections": [
+        "tensorflow",
+        "dl"
+      ],
+      "color": "#d00000",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "langchain",
+      "term": "LangChain",
+      "fullName": "LangChain",
+      "category": "인프라",
+      "description": "LangChain은 LLM 기반 애플리케이션 개발을 위한 프레임워크입니다. 체인, 에이전트, 메모리 등의 추상화를 제공합니다.",
+      "connections": [
+        "llm",
+        "agent",
+        "rag"
+      ],
+      "color": "#3ecd5e",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "최신",
+        "인프라"
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "term": "LlamaIndex",
+      "fullName": "LlamaIndex",
+      "category": "인프라",
+      "description": "LlamaIndex는 LLM과 외부 데이터를 연결하는 프레임워크입니다. RAG 파이프라인 구축에 특화되어 있습니다.",
+      "connections": [
+        "rag",
+        "llm",
+        "vector-db"
+      ],
+      "color": "#7c3aed",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "api",
+      "term": "API",
+      "fullName": "Application Programming Interface",
+      "category": "인프라",
+      "description": "API는 소프트웨어 간 상호작용을 위한 인터페이스입니다. OpenAI API, Anthropic API 등을 통해 LLM을 사용할 수 있습니다.",
+      "connections": [
+        "llm",
+        "openai",
+        "anthropic"
+      ],
+      "color": "#6366f1",
+      "level": "기초",
+      "tags": [
+        "실무",
+        "인프라"
+      ]
+    },
+    {
+      "id": "inference",
+      "term": "Inference",
+      "fullName": "Model Inference",
+      "category": "인프라",
+      "description": "추론은 학습된 모델을 사용하여 새로운 데이터에 대한 예측을 수행하는 과정입니다. 효율적인 추론을 위한 최적화 기법이 중요합니다.",
+      "connections": [
+        "llm",
+        "quantization",
+        "kv-cache"
+      ],
+      "color": "#0ea5e9",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "인프라"
+      ]
+    },
+    {
+      "id": "training",
+      "term": "Training",
+      "fullName": "Model Training",
+      "category": "인프라",
+      "description": "학습은 데이터로부터 모델의 파라미터를 최적화하는 과정입니다. GPU/TPU 등의 하드웨어 가속이 필수적입니다.",
+      "connections": [
+        "pretrain",
+        "fine-tuning",
+        "gpu"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "gpu",
+      "term": "GPU",
+      "fullName": "Graphics Processing Unit",
+      "category": "인프라",
+      "description": "GPU는 병렬 연산에 특화된 프로세서로, 딥러닝 학습과 추론에 필수적입니다. NVIDIA의 CUDA가 표준입니다.",
+      "connections": [
+        "training",
+        "inference",
+        "nvidia"
+      ],
+      "color": "#76b900",
+      "level": "기초",
+      "tags": [
+        "실무",
+        "인프라"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "term": "NVIDIA",
+      "fullName": "NVIDIA",
+      "category": "기업/조직",
+      "description": "NVIDIA는 AI 학습/추론용 GPU와 CUDA 플랫폼을 개발하는 기업입니다. A100, H100 등의 데이터센터 GPU가 AI 인프라의 핵심입니다.",
+      "connections": [
+        "gpu",
+        "cuda"
+      ],
+      "color": "#76b900",
+      "level": "기초",
+      "tags": [
+        "기업"
+      ]
+    },
+    {
+      "id": "cuda",
+      "term": "CUDA",
+      "fullName": "Compute Unified Device Architecture",
+      "category": "인프라",
+      "description": "CUDA는 NVIDIA GPU에서 병렬 컴퓨팅을 수행하기 위한 플랫폼입니다. 대부분의 딥러닝 프레임워크가 CUDA를 지원합니다.",
+      "connections": [
+        "gpu",
+        "nvidia",
+        "pytorch"
+      ],
+      "color": "#76b900",
+      "level": "심화",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "tpu",
+      "term": "TPU",
+      "fullName": "Tensor Processing Unit",
+      "category": "인프라",
+      "description": "TPU는 Google이 개발한 AI 전용 프로세서입니다. 대규모 모델 학습에 사용되며 Google Cloud에서 제공됩니다.",
+      "connections": [
+        "training",
+        "google-ai"
+      ],
+      "color": "#4285f4",
+      "level": "심화",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "quantization",
+      "term": "Quantization",
+      "fullName": "Model Quantization",
+      "category": "기법",
+      "description": "양자화는 모델의 가중치를 낮은 정밀도로 변환하여 크기와 추론 속도를 개선하는 기법입니다. INT8, INT4 등이 사용됩니다.",
+      "connections": [
+        "inference",
+        "qlora",
+        "optimization"
+      ],
+      "color": "#f59e0b",
+      "level": "심화",
+      "tags": [
+        "실무",
+        "최적화",
+        "기법"
+      ]
+    },
+    {
+      "id": "qlora",
+      "term": "QLoRA",
+      "fullName": "Quantized LoRA",
+      "category": "기법",
+      "description": "QLoRA는 양자화된 모델에 LoRA를 적용하는 메모리 효율적인 파인튜닝 기법입니다. 소비자 GPU에서도 대형 모델 파인튜닝이 가능합니다.",
+      "connections": [
+        "lora",
+        "quantization",
+        "fine-tuning"
+      ],
+      "color": "#06b6d4",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "kv-cache",
+      "term": "KV Cache",
+      "fullName": "Key-Value Cache",
+      "category": "아키텍처",
+      "description": "KV 캐시는 트랜스포머의 어텐션 계산에서 키와 값을 재사용하여 추론 속도를 높이는 기법입니다.",
+      "connections": [
+        "inference",
+        "attention",
+        "transformer"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "최적화",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "optimization",
+      "term": "Optimization",
+      "fullName": "Model Optimization",
+      "category": "기법",
+      "description": "모델 최적화는 추론 속도, 메모리 사용량, 정확도를 개선하는 다양한 기법입니다. 양자화, 프루닝, 지식 증류 등이 포함됩니다.",
+      "connections": [
+        "quantization",
+        "pruning",
+        "distillation"
+      ],
+      "color": "#10b981",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "pruning",
+      "term": "Pruning",
+      "fullName": "Model Pruning",
+      "category": "기법",
+      "description": "프루닝은 모델에서 중요하지 않은 가중치를 제거하여 모델 크기와 연산량을 줄이는 기법입니다.",
+      "connections": [
+        "optimization",
+        "sparsity"
+      ],
+      "color": "#84cc16",
+      "level": "심화",
+      "tags": [
+        "최적화",
+        "기법"
+      ]
+    },
+    {
+      "id": "distillation",
+      "term": "Distillation",
+      "fullName": "Knowledge Distillation",
+      "category": "기법",
+      "description": "지식 증류는 큰 교사 모델의 지식을 작은 학생 모델에 전달하는 기법입니다. 효율적인 모델 압축이 가능합니다.",
+      "connections": [
+        "optimization",
+        "transfer-learning"
+      ],
+      "color": "#22d3ee",
+      "level": "심화",
+      "tags": [
+        "최적화",
+        "기법"
+      ]
+    },
+    {
+      "id": "mha",
+      "term": "Multi-Head Attention",
+      "fullName": "Multi-Head Attention",
+      "category": "아키텍처",
+      "description": "멀티헤드 어텐션은 여러 어텐션 헤드를 병렬로 계산하여 다양한 관점의 정보를 학습하는 기법입니다. 트랜스포머의 핵심 구성요소입니다.",
+      "connections": [
+        "attention",
+        "transformer"
+      ],
+      "color": "#f97316",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "positional-encoding",
+      "term": "Positional Encoding",
+      "fullName": "Positional Encoding",
+      "category": "아키텍처",
+      "description": "위치 인코딩은 트랜스포머에 순서 정보를 제공하는 방법입니다. 사인/코사인 함수나 학습 가능한 임베딩을 사용합니다.",
+      "connections": [
+        "transformer",
+        "rope"
+      ],
+      "color": "#ec4899",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "rope",
+      "term": "RoPE",
+      "fullName": "Rotary Position Embedding",
+      "category": "아키텍처",
+      "description": "RoPE는 회전 행렬을 사용한 효율적인 위치 인코딩 방법입니다. LLaMA 등 최신 모델에서 널리 사용됩니다.",
+      "connections": [
+        "positional-encoding",
+        "llama"
+      ],
+      "color": "#d946ef",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "moe",
+      "term": "MoE",
+      "fullName": "Mixture of Experts",
+      "category": "아키텍처",
+      "description": "MoE는 여러 전문가 네트워크 중 일부만 활성화하는 아키텍처입니다. 파라미터 효율성을 높이면서 모델 용량을 확장합니다.",
+      "connections": [
+        "transformer",
+        "gemini",
+        "sparse"
+      ],
+      "color": "#7c3aed",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "sparse",
+      "term": "Sparse Models",
+      "fullName": "Sparse Models",
+      "category": "아키텍처",
+      "description": "스파스 모델은 전체 파라미터 중 일부만 활성화되는 구조입니다. MoE, 조건부 연산 등을 통해 효율성을 높입니다.",
+      "connections": [
+        "moe",
+        "pruning"
+      ],
+      "color": "#6366f1",
+      "level": "심화",
+      "tags": [
+        "최적화",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "activation",
+      "term": "Activation Function",
+      "fullName": "Activation Function",
+      "category": "아키텍처",
+      "description": "활성화 함수는 신경망에 비선형성을 추가하는 함수입니다. ReLU, GELU, SiLU 등이 널리 사용됩니다.",
+      "connections": [
+        "neural-network",
+        "gelu",
+        "relu"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "gelu",
+      "term": "GELU",
+      "fullName": "Gaussian Error Linear Unit",
+      "category": "아키텍처",
+      "description": "GELU는 트랜스포머에서 주로 사용되는 활성화 함수입니다. 입력에 확률적 정규화를 적용합니다.",
+      "connections": [
+        "activation",
+        "transformer"
+      ],
+      "color": "#0d9488",
+      "level": "심화",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "relu",
+      "term": "ReLU",
+      "fullName": "Rectified Linear Unit",
+      "category": "아키텍처",
+      "description": "ReLU는 음수를 0으로 변환하는 간단하고 효과적인 활성화 함수입니다. CNN 등에서 널리 사용됩니다.",
+      "connections": [
+        "activation",
+        "cnn"
+      ],
+      "color": "#0891b2",
+      "level": "중급",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "normalization",
+      "term": "Normalization",
+      "fullName": "Layer Normalization",
+      "category": "아키텍처",
+      "description": "정규화는 신경망의 학습을 안정화하는 기법입니다. LayerNorm, BatchNorm, RMSNorm 등이 있습니다.",
+      "connections": [
+        "transformer",
+        "neural-network"
+      ],
+      "color": "#a855f7",
+      "level": "심화",
+      "tags": [
+        "이론",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "dropout",
+      "term": "Dropout",
+      "fullName": "Dropout",
+      "category": "기법",
+      "description": "드롭아웃은 학습 시 무작위로 뉴런을 비활성화하여 과적합을 방지하는 정규화 기법입니다.",
+      "connections": [
+        "regularization",
+        "neural-network"
+      ],
+      "color": "#f472b6",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "regularization",
+      "term": "Regularization",
+      "fullName": "Regularization",
+      "category": "기법",
+      "description": "정규화는 모델의 과적합을 방지하는 기법들의 총칭입니다. L1/L2 정규화, 드롭아웃 등이 포함됩니다.",
+      "connections": [
+        "dropout",
+        "overfitting"
+      ],
+      "color": "#ec4899",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "overfitting",
+      "term": "Overfitting",
+      "fullName": "Overfitting",
+      "category": "핵심 개념",
+      "description": "과적합은 모델이 훈련 데이터에 과도하게 맞춰져 새로운 데이터에 일반화하지 못하는 현상입니다.",
+      "connections": [
+        "regularization",
+        "underfitting",
+        "validation"
+      ],
+      "color": "#dc2626",
+      "level": "기초",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "underfitting",
+      "term": "Underfitting",
+      "fullName": "Underfitting",
+      "category": "핵심 개념",
+      "description": "과소적합은 모델이 훈련 데이터의 패턴을 충분히 학습하지 못한 상태입니다. 모델 용량 부족이 원인일 수 있습니다.",
+      "connections": [
+        "overfitting",
+        "bias-variance"
+      ],
+      "color": "#f97316",
+      "level": "기초",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "bias-variance",
+      "term": "Bias-Variance",
+      "fullName": "Bias-Variance Tradeoff",
+      "category": "핵심 개념",
+      "description": "편향-분산 트레이드오프는 모델의 복잡도와 일반화 성능 간의 균형입니다. 적절한 모델 복잡도를 찾는 것이 중요합니다.",
+      "connections": [
+        "overfitting",
+        "underfitting"
+      ],
+      "color": "#fbbf24",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "핵심"
+      ]
+    },
+    {
+      "id": "validation",
+      "term": "Validation",
+      "fullName": "Model Validation",
+      "category": "기법",
+      "description": "검증은 모델의 성능을 평가하고 하이퍼파라미터를 조정하는 과정입니다. 교차 검증, 홀드아웃 등의 방법이 있습니다.",
+      "connections": [
+        "overfitting",
+        "hyperparameter",
+        "cross-validation"
+      ],
+      "color": "#4ade80",
+      "level": "기초",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "cross-validation",
+      "term": "Cross-Validation",
+      "fullName": "Cross-Validation",
+      "category": "기법",
+      "description": "교차 검증은 데이터를 여러 폴드로 나누어 모델을 반복 평가하는 방법입니다. K-fold가 대표적입니다.",
+      "connections": [
+        "validation",
+        "hyperparameter"
+      ],
+      "color": "#22d3ee",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "hyperparameter",
+      "term": "Hyperparameter",
+      "fullName": "Hyperparameter Tuning",
+      "category": "기법",
+      "description": "하이퍼파라미터는 학습 전에 설정하는 모델 구성 값입니다. 학습률, 배치 크기, 레이어 수 등이 포함됩니다.",
+      "connections": [
+        "validation",
+        "learning-rate"
+      ],
+      "color": "#818cf8",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "learning-rate",
+      "term": "Learning Rate",
+      "fullName": "Learning Rate",
+      "category": "기법",
+      "description": "학습률은 가중치 업데이트의 크기를 결정하는 하이퍼파라미터입니다. 적절한 학습률이 수렴에 중요합니다.",
+      "connections": [
+        "hyperparameter",
+        "optimizer"
+      ],
+      "color": "#a78bfa",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "optimizer",
+      "term": "Optimizer",
+      "fullName": "Optimizer",
+      "category": "기법",
+      "description": "옵티마이저는 손실을 최소화하도록 가중치를 업데이트하는 알고리즘입니다. Adam, SGD, AdamW 등이 있습니다.",
+      "connections": [
+        "learning-rate",
+        "gradient-descent",
+        "adam"
+      ],
+      "color": "#f472b6",
+      "level": "심화",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "adam",
+      "term": "Adam",
+      "fullName": "Adam Optimizer",
+      "category": "기법",
+      "description": "Adam은 모멘텀과 적응적 학습률을 결합한 옵티마이저입니다. 딥러닝에서 가장 널리 사용됩니다.",
+      "connections": [
+        "optimizer",
+        "adamw"
+      ],
+      "color": "#e879f9",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "adamw",
+      "term": "AdamW",
+      "fullName": "AdamW Optimizer",
+      "category": "기법",
+      "description": "AdamW는 Adam에 분리된 가중치 감쇠를 적용한 옵티마이저입니다. 트랜스포머 학습에서 선호됩니다.",
+      "connections": [
+        "adam",
+        "optimizer"
+      ],
+      "color": "#d946ef",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "gradient-descent",
+      "term": "Gradient Descent",
+      "fullName": "Gradient Descent",
+      "category": "기법",
+      "description": "경사 하강법은 손실 함수의 기울기를 따라 파라미터를 업데이트하는 최적화 알고리즘입니다.",
+      "connections": [
+        "optimizer",
+        "backprop"
+      ],
+      "color": "#0ea5e9",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "backprop",
+      "term": "Backpropagation",
+      "fullName": "Backpropagation",
+      "category": "기법",
+      "description": "역전파는 출력에서 입력 방향으로 기울기를 계산하여 가중치를 업데이트하는 알고리즘입니다. 신경망 학습의 핵심입니다.",
+      "connections": [
+        "gradient-descent",
+        "neural-network"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "loss-function",
+      "term": "Loss Function",
+      "fullName": "Loss Function",
+      "category": "기법",
+      "description": "손실 함수는 모델의 예측과 실제 값의 차이를 측정합니다. 크로스 엔트로피, MSE 등이 사용됩니다.",
+      "connections": [
+        "gradient-descent",
+        "cross-entropy"
+      ],
+      "color": "#f59e0b",
+      "level": "중급",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "cross-entropy",
+      "term": "Cross-Entropy",
+      "fullName": "Cross-Entropy Loss",
+      "category": "기법",
+      "description": "크로스 엔트로피는 분류 문제에서 사용되는 손실 함수입니다. LLM의 언어 모델링에도 사용됩니다.",
+      "connections": [
+        "loss-function",
+        "classification"
+      ],
+      "color": "#fb923c",
+      "level": "심화",
+      "tags": [
+        "이론",
+        "기법"
+      ]
+    },
+    {
+      "id": "perplexity",
+      "term": "Perplexity",
+      "fullName": "Perplexity",
+      "category": "평가",
+      "description": "퍼플렉시티는 언어 모델의 성능을 측정하는 지표입니다. 낮을수록 모델이 텍스트를 잘 예측합니다.",
+      "connections": [
+        "llm",
+        "evaluation"
+      ],
+      "color": "#84cc16",
+      "level": "심화",
+      "tags": [
+        "이론",
+        "평가"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "term": "Evaluation",
+      "fullName": "Model Evaluation",
+      "category": "평가",
+      "description": "모델 평가는 학습된 모델의 성능을 측정하는 과정입니다. 정확도, F1 점수, BLEU 등 다양한 지표가 사용됩니다.",
+      "connections": [
+        "perplexity",
+        "benchmark",
+        "accuracy"
+      ],
+      "color": "#4ade80",
+      "level": "중급",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "accuracy",
+      "term": "Accuracy",
+      "fullName": "Accuracy",
+      "category": "평가",
+      "description": "정확도는 올바른 예측의 비율을 나타내는 기본적인 평가 지표입니다. 불균형 데이터에서는 한계가 있습니다.",
+      "connections": [
+        "evaluation",
+        "f1-score"
+      ],
+      "color": "#22d3ee",
+      "level": "기초",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "f1-score",
+      "term": "F1 Score",
+      "fullName": "F1 Score",
+      "category": "평가",
+      "description": "F1 점수는 정밀도와 재현율의 조화 평균입니다. 불균형 데이터셋에서 더 의미 있는 지표입니다.",
+      "connections": [
+        "accuracy",
+        "precision-recall"
+      ],
+      "color": "#a78bfa",
+      "level": "중급",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "precision-recall",
+      "term": "Precision & Recall",
+      "fullName": "Precision and Recall",
+      "category": "평가",
+      "description": "정밀도는 양성 예측 중 실제 양성의 비율, 재현율은 실제 양성 중 예측된 양성의 비율입니다.",
+      "connections": [
+        "f1-score",
+        "evaluation"
+      ],
+      "color": "#f472b6",
+      "level": "중급",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "term": "Benchmark",
+      "fullName": "AI Benchmark",
+      "category": "평가",
+      "description": "벤치마크는 AI 모델의 성능을 표준화된 방식으로 비교하는 데이터셋과 평가 방법입니다. MMLU, HumanEval 등이 있습니다.",
+      "connections": [
+        "evaluation",
+        "mmlu",
+        "humaneval"
+      ],
+      "color": "#6366f1",
+      "level": "중급",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "mmlu",
+      "term": "MMLU",
+      "fullName": "Massive Multitask Language Understanding",
+      "category": "평가",
+      "description": "MMLU는 57개 분야의 지식을 평가하는 벤치마크입니다. LLM의 일반적인 지식 수준을 측정합니다.",
+      "connections": [
+        "benchmark",
+        "llm"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "humaneval",
+      "term": "HumanEval",
+      "fullName": "HumanEval",
+      "category": "평가",
+      "description": "HumanEval은 LLM의 코드 생성 능력을 평가하는 벤치마크입니다. Python 함수 작성 문제로 구성됩니다.",
+      "connections": [
+        "benchmark",
+        "code-generation"
+      ],
+      "color": "#ec4899",
+      "level": "심화",
+      "tags": [
+        "평가"
+      ]
+    },
+    {
+      "id": "code-generation",
+      "term": "Code Generation",
+      "fullName": "AI Code Generation",
+      "category": "응용",
+      "description": "코드 생성은 자연어 설명이나 맥락으로부터 프로그램 코드를 생성하는 AI 능력입니다. Copilot, Cursor 등이 예시입니다.",
+      "connections": [
+        "humaneval",
+        "llm",
+        "copilot"
+      ],
+      "color": "#f97316",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "copilot",
+      "term": "GitHub Copilot",
+      "fullName": "GitHub Copilot",
+      "category": "응용",
+      "description": "GitHub Copilot은 코드 편집기에서 AI가 코드를 제안하고 완성해주는 도구입니다. OpenAI Codex 기반입니다.",
+      "connections": [
+        "code-generation",
+        "openai"
+      ],
+      "color": "#6e40c9",
+      "level": "기초",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "system-prompt",
+      "term": "System Prompt",
+      "fullName": "System Prompt",
+      "category": "기법",
+      "description": "시스템 프롬프트는 LLM의 행동, 성격, 제약사항을 정의하는 초기 지시문입니다. 역할 설정과 가이드라인을 포함합니다.",
+      "connections": [
+        "prompt",
+        "llm"
+      ],
+      "color": "#be123c",
+      "level": "기초",
+      "tags": [
+        "실무",
+        "기법"
+      ]
+    },
+    {
+      "id": "temperature",
+      "term": "Temperature",
+      "fullName": "Sampling Temperature",
+      "category": "기법",
+      "description": "온도는 LLM 출력의 무작위성을 조절하는 파라미터입니다. 높을수록 창의적, 낮을수록 결정적인 출력을 생성합니다.",
+      "connections": [
+        "sampling",
+        "top-p"
+      ],
+      "color": "#dc2626",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "top-p",
+      "term": "Top-p (Nucleus)",
+      "fullName": "Nucleus Sampling",
+      "category": "기법",
+      "description": "Top-p 샘플링은 누적 확률이 p에 도달할 때까지의 토큰 중에서 선택하는 방법입니다. 다양성과 일관성의 균형을 제공합니다.",
+      "connections": [
+        "sampling",
+        "temperature",
+        "top-k"
+      ],
+      "color": "#f43f5e",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "top-k",
+      "term": "Top-k",
+      "fullName": "Top-k Sampling",
+      "category": "기법",
+      "description": "Top-k 샘플링은 확률이 가장 높은 k개 토큰 중에서 무작위로 선택하는 방법입니다.",
+      "connections": [
+        "sampling",
+        "top-p"
+      ],
+      "color": "#ef4444",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "sampling",
+      "term": "Sampling",
+      "fullName": "Text Sampling",
+      "category": "기법",
+      "description": "샘플링은 LLM이 다음 토큰을 선택하는 방법입니다. Greedy, Top-k, Top-p, Temperature 등의 전략이 있습니다.",
+      "connections": [
+        "temperature",
+        "top-p",
+        "top-k",
+        "beam-search"
+      ],
+      "color": "#fb923c",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "beam-search",
+      "term": "Beam Search",
+      "fullName": "Beam Search",
+      "category": "기법",
+      "description": "빔 서치는 여러 후보 시퀀스를 동시에 탐색하여 최적의 출력을 찾는 디코딩 방법입니다. 번역 등에 자주 사용됩니다.",
+      "connections": [
+        "sampling",
+        "decoding"
+      ],
+      "color": "#fbbf24",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "decoding",
+      "term": "Decoding",
+      "fullName": "Text Decoding",
+      "category": "기법",
+      "description": "디코딩은 LLM이 토큰 시퀀스를 생성하는 과정입니다. 샘플링 전략에 따라 출력의 특성이 달라집니다.",
+      "connections": [
+        "beam-search",
+        "sampling"
+      ],
+      "color": "#a3e635",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "sft",
+      "term": "SFT",
+      "fullName": "Supervised Fine-Tuning",
+      "category": "기법",
+      "description": "SFT는 지시-응답 쌍 데이터로 모델을 학습시키는 파인튜닝 방법입니다. RLHF 이전 단계로 주로 사용됩니다.",
+      "connections": [
+        "fine-tuning",
+        "rlhf",
+        "instruction-tuning"
+      ],
+      "color": "#4ade80",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "instruction-tuning",
+      "term": "Instruction Tuning",
+      "fullName": "Instruction Tuning",
+      "category": "기법",
+      "description": "인스트럭션 튜닝은 다양한 지시 따르기 데이터로 모델을 학습시켜 범용 지시 수행 능력을 향상시키는 방법입니다.",
+      "connections": [
+        "sft",
+        "fine-tuning"
+      ],
+      "color": "#22d3ee",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "dpo",
+      "term": "DPO",
+      "fullName": "Direct Preference Optimization",
+      "category": "기법",
+      "description": "DPO는 보상 모델 없이 선호도 데이터로 직접 모델을 최적화하는 RLHF 대안입니다. 더 간단하고 안정적입니다.",
+      "connections": [
+        "rlhf",
+        "alignment"
+      ],
+      "color": "#a78bfa",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "기법"
+      ]
+    },
+    {
+      "id": "ppo",
+      "term": "PPO",
+      "fullName": "Proximal Policy Optimization",
+      "category": "기법",
+      "description": "PPO는 RLHF에서 정책을 업데이트하는 강화학습 알고리즘입니다. 안정적인 학습을 위해 정책 변화를 제한합니다.",
+      "connections": [
+        "rlhf",
+        "reinforcement",
+        "reward-model"
+      ],
+      "color": "#f472b6",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "reward-model",
+      "term": "Reward Model",
+      "fullName": "Reward Model",
+      "category": "기법",
+      "description": "보상 모델은 인간 선호도를 예측하도록 학습된 모델입니다. RLHF에서 LLM 학습의 보상 신호로 사용됩니다.",
+      "connections": [
+        "rlhf",
+        "ppo",
+        "reinforcement"
+      ],
+      "color": "#e879f9",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "constitutional-ai",
+      "term": "Constitutional AI",
+      "fullName": "Constitutional AI",
+      "category": "안전",
+      "description": "Constitutional AI는 AI가 원칙에 따라 자체적으로 출력을 비평하고 수정하도록 학습하는 Anthropic의 방법론입니다.",
+      "connections": [
+        "anthropic",
+        "claude",
+        "alignment"
+      ],
+      "color": "#d97706",
+      "level": "심화",
+      "tags": [
+        "안전"
+      ]
+    },
+    {
+      "id": "red-teaming",
+      "term": "Red Teaming",
+      "fullName": "AI Red Teaming",
+      "category": "안전",
+      "description": "레드 티밍은 AI 시스템의 취약점을 찾기 위해 의도적으로 공격하는 보안 평가 방법입니다.",
+      "connections": [
+        "safety",
+        "jailbreak"
+      ],
+      "color": "#dc2626",
+      "level": "심화",
+      "tags": [
+        "안전",
+        "보안"
+      ]
+    },
+    {
+      "id": "jailbreak",
+      "term": "Jailbreak",
+      "fullName": "Jailbreak",
+      "category": "안전",
+      "description": "탈옥은 LLM의 안전 가드레일을 우회하려는 시도입니다. 프롬프트 인젝션의 한 형태입니다.",
+      "connections": [
+        "red-teaming",
+        "prompt-injection"
+      ],
+      "color": "#be123c",
+      "level": "중급",
+      "tags": [
+        "안전",
+        "보안"
+      ]
+    },
+    {
+      "id": "prompt-injection",
+      "term": "Prompt Injection",
+      "fullName": "Prompt Injection",
+      "category": "안전",
+      "description": "프롬프트 인젝션은 악의적인 입력으로 LLM의 지시를 변경하려는 공격입니다. LLM 애플리케이션의 주요 보안 위협입니다.",
+      "connections": [
+        "jailbreak",
+        "safety"
+      ],
+      "color": "#f43f5e",
+      "level": "중급",
+      "tags": [
+        "실무",
+        "보안",
+        "안전"
+      ]
+    },
+    {
+      "id": "grounding",
+      "term": "Grounding",
+      "fullName": "Grounding",
+      "category": "기법",
+      "description": "그라운딩은 LLM의 출력을 외부 데이터나 사실에 기반하게 하는 기법입니다. 환각을 줄이는 데 도움이 됩니다.",
+      "connections": [
+        "hallucination",
+        "rag"
+      ],
+      "color": "#10b981",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "interpretability",
+      "term": "Interpretability",
+      "fullName": "AI Interpretability",
+      "category": "안전",
+      "description": "해석 가능성은 AI 모델의 결정 과정을 이해하고 설명하는 능력입니다. 기계적 해석 가능성 연구가 진행 중입니다.",
+      "connections": [
+        "safety",
+        "xai"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "안전"
+      ]
+    },
+    {
+      "id": "xai",
+      "term": "XAI",
+      "fullName": "Explainable AI",
+      "category": "안전",
+      "description": "설명 가능한 AI는 AI의 결정을 인간이 이해할 수 있도록 설명하는 연구 분야입니다. LIME, SHAP 등의 기법이 있습니다.",
+      "connections": [
+        "interpretability",
+        "safety"
+      ],
+      "color": "#a855f7",
+      "level": "심화",
+      "tags": [
+        "안전"
+      ]
+    },
+    {
+      "id": "agi",
+      "term": "AGI",
+      "fullName": "Artificial General Intelligence",
+      "category": "핵심 개념",
+      "description": "범용 인공지능은 인간 수준의 다양한 인지 작업을 수행할 수 있는 가상의 AI 시스템입니다. 아직 달성되지 않았습니다.",
+      "connections": [
+        "ai",
+        "narrow-ai",
+        "superintelligence"
+      ],
+      "color": "#00d4ff",
+      "level": "심화",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "narrow-ai",
+      "term": "Narrow AI",
+      "fullName": "Narrow AI / ANI",
+      "category": "핵심 개념",
+      "description": "특화 인공지능은 특정 작업에 특화된 현재의 AI 시스템입니다. 체스, 이미지 분류 등 단일 도메인에서 동작합니다.",
+      "connections": [
+        "ai",
+        "agi"
+      ],
+      "color": "#7c3aed",
+      "level": "기초",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "superintelligence",
+      "term": "Superintelligence",
+      "fullName": "Superintelligence",
+      "category": "핵심 개념",
+      "description": "초지능은 모든 영역에서 인간 지능을 초월하는 가상의 AI입니다. AI 안전 연구의 주요 관심사입니다.",
+      "connections": [
+        "agi",
+        "safety"
+      ],
+      "color": "#f472b6",
+      "level": "심화",
+      "tags": [
+        "핵심"
+      ]
+    },
+    {
+      "id": "multi-agent",
+      "term": "Multi-Agent",
+      "fullName": "Multi-Agent Systems",
+      "category": "응용",
+      "description": "멀티 에이전트 시스템은 여러 AI 에이전트가 협력하거나 경쟁하여 작업을 수행하는 구조입니다.",
+      "connections": [
+        "agent",
+        "swarm"
+      ],
+      "color": "#f59e0b",
+      "level": "심화",
+      "tags": [
+        "최신",
+        "응용"
+      ]
+    },
+    {
+      "id": "swarm",
+      "term": "Swarm Intelligence",
+      "fullName": "Swarm Intelligence",
+      "category": "응용",
+      "description": "군집 지능은 분산된 에이전트들의 집단 행동에서 나타나는 지능입니다. 개미, 새 무리 등에서 영감을 얻었습니다.",
+      "connections": [
+        "multi-agent",
+        "agent"
+      ],
+      "color": "#fb923c",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "tot",
+      "term": "ToT",
+      "fullName": "Tree of Thoughts",
+      "category": "기법",
+      "description": "Tree of Thoughts는 LLM이 여러 추론 경로를 탐색하여 복잡한 문제를 해결하는 프롬프팅 기법입니다.",
+      "connections": [
+        "cot",
+        "reasoning"
+      ],
+      "color": "#ef4444",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "adapter",
+      "term": "Adapter",
+      "fullName": "Adapter Layers",
+      "category": "기법",
+      "description": "어댑터는 사전 학습된 모델에 작은 학습 가능한 모듈을 추가하는 PEFT 기법입니다. 원본 가중치를 고정하고 어댑터만 학습합니다.",
+      "connections": [
+        "peft",
+        "lora"
+      ],
+      "color": "#06b6d4",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "ner",
+      "term": "NER",
+      "fullName": "Named Entity Recognition",
+      "category": "응용",
+      "description": "개체명 인식은 텍스트에서 인명, 지명, 기관명 등의 고유명사를 식별하는 NLP 작업입니다.",
+      "connections": [
+        "nlp",
+        "information-extraction"
+      ],
+      "color": "#6366f1",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "sentiment",
+      "term": "Sentiment Analysis",
+      "fullName": "Sentiment Analysis",
+      "category": "응용",
+      "description": "감성 분석은 텍스트의 긍정/부정 감정을 분류하는 NLP 작업입니다. 리뷰 분석, 소셜 미디어 모니터링 등에 활용됩니다.",
+      "connections": [
+        "nlp",
+        "classification"
+      ],
+      "color": "#ec4899",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "information-extraction",
+      "term": "Information Extraction",
+      "fullName": "Information Extraction",
+      "category": "응용",
+      "description": "정보 추출은 비정형 텍스트에서 구조화된 정보를 추출하는 NLP 분야입니다. NER, 관계 추출 등이 포함됩니다.",
+      "connections": [
+        "ner",
+        "nlp"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "summarization",
+      "term": "Summarization",
+      "fullName": "Text Summarization",
+      "category": "응용",
+      "description": "텍스트 요약은 긴 문서를 핵심 내용만 담은 짧은 버전으로 압축하는 NLP 작업입니다. 추출적, 생성적 요약이 있습니다.",
+      "connections": [
+        "nlp",
+        "llm"
+      ],
+      "color": "#0ea5e9",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "translation",
+      "term": "Machine Translation",
+      "fullName": "Machine Translation",
+      "category": "응용",
+      "description": "기계 번역은 텍스트를 한 언어에서 다른 언어로 자동 변환하는 기술입니다. 신경망 기반 번역이 현재 주류입니다.",
+      "connections": [
+        "nlp",
+        "transformer",
+        "encoder"
+      ],
+      "color": "#14b8a6",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "speech-to-text",
+      "term": "Speech-to-Text",
+      "fullName": "Speech-to-Text / ASR",
+      "category": "응용",
+      "description": "음성 인식은 음성을 텍스트로 변환하는 기술입니다. Whisper, Google Speech API 등이 사용됩니다.",
+      "connections": [
+        "whisper",
+        "multimodal"
+      ],
+      "color": "#f97316",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "text-to-speech",
+      "term": "Text-to-Speech",
+      "fullName": "Text-to-Speech / TTS",
+      "category": "응용",
+      "description": "음성 합성은 텍스트를 자연스러운 음성으로 변환하는 기술입니다. ElevenLabs, VITS 등의 모델이 사용됩니다.",
+      "connections": [
+        "multimodal",
+        "generative-ai"
+      ],
+      "color": "#fb923c",
+      "level": "중급",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "whisper",
+      "term": "Whisper",
+      "fullName": "OpenAI Whisper",
+      "category": "모델",
+      "description": "Whisper는 OpenAI가 개발한 범용 음성 인식 모델입니다. 다국어 음성을 텍스트로 변환하고 번역합니다.",
+      "connections": [
+        "speech-to-text",
+        "openai"
+      ],
+      "color": "#9333ea",
+      "level": "중급",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "sam",
+      "term": "SAM",
+      "fullName": "Segment Anything Model",
+      "category": "모델",
+      "description": "SAM은 Meta AI가 개발한 범용 이미지 분할 모델입니다. 프롬프트로 이미지의 어떤 객체도 분할할 수 있습니다.",
+      "connections": [
+        "image-segmentation",
+        "meta-ai"
+      ],
+      "color": "#0668e1",
+      "level": "심화",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "yolo",
+      "term": "YOLO",
+      "fullName": "You Only Look Once",
+      "category": "모델",
+      "description": "YOLO는 실시간 객체 탐지 모델 시리즈입니다. 빠른 속도로 이미지에서 객체를 감지하고 분류합니다.",
+      "connections": [
+        "object-detection",
+        "computer-vision"
+      ],
+      "color": "#22c55e",
+      "level": "심화",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "alphafold",
+      "term": "AlphaFold",
+      "fullName": "AlphaFold",
+      "category": "모델",
+      "description": "AlphaFold는 DeepMind가 개발한 단백질 구조 예측 AI입니다. 생물학 연구에 혁명적 영향을 미쳤습니다.",
+      "connections": [
+        "google-ai",
+        "scientific-ai"
+      ],
+      "color": "#4285f4",
+      "level": "심화",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "scientific-ai",
+      "term": "Scientific AI",
+      "fullName": "AI for Science",
+      "category": "응용",
+      "description": "과학 AI는 물리, 화학, 생물학 등의 과학 연구에 AI를 활용하는 분야입니다. 신약 개발, 재료 발견 등에 사용됩니다.",
+      "connections": [
+        "alphafold",
+        "ai"
+      ],
+      "color": "#7c3aed",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "robotics",
+      "term": "Robotics AI",
+      "fullName": "AI Robotics",
+      "category": "응용",
+      "description": "로보틱스 AI는 로봇의 인지, 제어, 의사결정에 AI를 적용하는 분야입니다. 강화학습, 컴퓨터 비전이 핵심 기술입니다.",
+      "connections": [
+        "reinforcement",
+        "computer-vision"
+      ],
+      "color": "#64748b",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "autonomous-driving",
+      "term": "Autonomous Driving",
+      "fullName": "Autonomous Driving",
+      "category": "응용",
+      "description": "자율주행은 AI가 차량을 제어하여 운전하는 기술입니다. 센서 융합, 인지, 의사결정 AI가 핵심입니다.",
+      "connections": [
+        "computer-vision",
+        "robotics",
+        "reinforcement"
+      ],
+      "color": "#475569",
+      "level": "심화",
+      "tags": [
+        "응용"
+      ]
+    },
+    {
+      "id": "word2vec",
+      "term": "Word2Vec",
+      "fullName": "Word2Vec",
+      "category": "기법",
+      "description": "Word2Vec은 단어를 벡터로 표현하는 초기 임베딩 기법입니다. CBOW와 Skip-gram 방식이 있습니다.",
+      "connections": [
+        "embedding",
+        "nlp"
+      ],
+      "color": "#84cc16",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "bpe",
+      "term": "BPE",
+      "fullName": "Byte Pair Encoding",
+      "category": "데이터",
+      "description": "BPE는 자주 등장하는 문자 쌍을 병합하여 서브워드 토큰을 생성하는 알고리즘입니다. GPT 토크나이저에 사용됩니다.",
+      "connections": [
+        "tokenizer",
+        "token"
+      ],
+      "color": "#22d3ee",
+      "level": "심화",
+      "tags": [
+        "데이터"
+      ]
+    },
+    {
+      "id": "latent-space",
+      "term": "Latent Space",
+      "fullName": "Latent Space",
+      "category": "아키텍처",
+      "description": "잠재 공간은 데이터의 압축된 표현이 존재하는 고차원 공간입니다. VAE, Diffusion 모델에서 핵심적입니다.",
+      "connections": [
+        "vae",
+        "stable-diffusion",
+        "embedding"
+      ],
+      "color": "#8b5cf6",
+      "level": "심화",
+      "tags": [
+        "이론",
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "gpt-4v",
+      "term": "GPT-4V",
+      "fullName": "GPT-4 Vision",
+      "category": "모델",
+      "description": "GPT-4V는 이미지 이해 기능이 추가된 GPT-4입니다. 이미지에 대한 질문에 답하고 분석할 수 있습니다.",
+      "connections": [
+        "gpt",
+        "multimodal",
+        "computer-vision"
+      ],
+      "color": "#10b981",
+      "level": "중급",
+      "tags": [
+        "모델"
+      ]
+    },
+    {
+      "id": "perceptron",
+      "term": "Perceptron",
+      "fullName": "Perceptron",
+      "category": "아키텍처",
+      "description": "퍼셉트론은 가장 단순한 형태의 인공 뉴런입니다. 입력의 가중합에 활성화 함수를 적용합니다.",
+      "connections": [
+        "neural-network",
+        "activation"
+      ],
+      "color": "#d946ef",
+      "level": "기초",
+      "tags": [
+        "아키텍처"
+      ]
+    },
+    {
+      "id": "faiss",
+      "term": "FAISS",
+      "fullName": "Facebook AI Similarity Search",
+      "category": "인프라",
+      "description": "FAISS는 Meta가 개발한 고속 벡터 유사도 검색 라이브러리입니다. 대규모 임베딩 검색에 사용됩니다.",
+      "connections": [
+        "vector-db",
+        "embedding"
+      ],
+      "color": "#0668e1",
+      "level": "심화",
+      "tags": [
+        "인프라"
+      ]
+    },
+    {
+      "id": "k-means",
+      "term": "K-Means",
+      "fullName": "K-Means Clustering",
+      "category": "기법",
+      "description": "K-Means는 데이터를 K개의 클러스터로 분할하는 비지도학습 알고리즘입니다. 중심점을 반복적으로 업데이트합니다.",
+      "connections": [
+        "clustering",
+        "unsupervised"
+      ],
+      "color": "#a78bfa",
+      "level": "중급",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "dimensionality-reduction",
+      "term": "Dimensionality Reduction",
+      "fullName": "Dimensionality Reduction",
+      "category": "기법",
+      "description": "차원 축소는 고차원 데이터를 저차원으로 변환하는 기법입니다. PCA, t-SNE, UMAP 등이 사용됩니다.",
+      "connections": [
+        "unsupervised",
+        "pca"
+      ],
+      "color": "#22d3ee",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "pca",
+      "term": "PCA",
+      "fullName": "Principal Component Analysis",
+      "category": "기법",
+      "description": "주성분 분석은 데이터의 분산을 최대로 보존하는 직교 축으로 투영하는 차원 축소 기법입니다.",
+      "connections": [
+        "dimensionality-reduction",
+        "unsupervised"
+      ],
+      "color": "#14b8a6",
+      "level": "심화",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "linear-regression",
+      "term": "Linear Regression",
+      "fullName": "Linear Regression",
+      "category": "기법",
+      "description": "선형 회귀는 입력과 출력 간의 선형 관계를 모델링하는 기본적인 예측 알고리즘입니다.",
+      "connections": [
+        "regression",
+        "supervised"
+      ],
+      "color": "#34d399",
+      "level": "기초",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "logistic-regression",
+      "term": "Logistic Regression",
+      "fullName": "Logistic Regression",
+      "category": "기법",
+      "description": "로지스틱 회귀는 이진 분류를 위한 기본적인 알고리즘입니다. 시그모이드 함수를 사용합니다.",
+      "connections": [
+        "classification",
+        "supervised"
+      ],
+      "color": "#60a5fa",
+      "level": "기초",
+      "tags": [
+        "기법"
+      ]
+    },
+    {
+      "id": "sparsity",
+      "term": "Sparsity",
+      "fullName": "Sparsity",
+      "category": "기법",
+      "description": "희소성은 대부분의 값이 0인 데이터나 모델 구조를 의미합니다. 효율적인 저장과 연산이 가능합니다.",
+      "connections": [
+        "pruning",
+        "sparse"
+      ],
+      "color": "#6366f1",
+      "level": "심화",
+      "tags": [
+        "최적화",
+        "기법"
+      ]
+    }
+  ],
+  "categories": {
+    "핵심 개념": {
+      "color": "#00d4ff",
+      "description": "AI의 기본 개념과 핵심 분야"
+    },
+    "모델": {
+      "color": "#00ffcc",
+      "description": "AI 모델과 관련된 개념"
+    },
+    "아키텍처": {
+      "color": "#fbbf24",
+      "description": "모델 구조와 설계 패턴"
+    },
+    "데이터": {
+      "color": "#a3e635",
+      "description": "데이터 처리와 표현"
+    },
+    "인프라": {
+      "color": "#818cf8",
+      "description": "AI 시스템 인프라"
+    },
+    "기법": {
+      "color": "#e879f9",
+      "description": "AI 기법과 방법론"
+    },
+    "응용": {
+      "color": "#f59e0b",
+      "description": "AI 응용과 적용 사례"
+    },
+    "안전": {
+      "color": "#dc2626",
+      "description": "AI 안전과 윤리"
+    },
+    "평가": {
+      "color": "#4ade80",
+      "description": "AI 모델 평가와 벤치마크"
+    },
+    "기업/조직": {
+      "color": "#64748b",
+      "description": "주요 AI 기업과 연구 조직"
+    }
+  }
+}
